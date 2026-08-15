@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blissful Skin</title>
+<meta name="description" content="Affordable anti-tarnish jewellery — chains, earrings, rings, bracelets and watches. Ships across India. By Chahat.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+
+<body>
+
+<header class="mast">
+  <div class="mast__in">
+    <a class="mark" href="#top">
+      <span class="mark__name" data-s="brand_name">Blissful Skin</span>
+      <span class="mark__no" data-s="brand_by">By Chahat</span>
+    </a>
+    <nav class="mast__nav">
+      <a href="#shelf-sec">Shop</a>
+      <a href="#care">Care</a>
+      <a href="#ship">Shipping</a>
+      <a href="#faq">Questions</a>
+      <a href="track.html">Track order</a>
+    </nav>
+    <button class="btn cartbtn" id="openCart">
+      Bag <b id="cartCount" style="display:none">0</b>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="rv">
+      <span class="label" data-s="eyebrow"></span>
+      <h1 data-s="tagline"></h1>
+      <p class="hero__lede" data-s="intro"></p>
+      <p class="hero__lede" data-s="intro_2"></p>
+      <div class="hero__acts">
+        <a class="btn btn--gold btn--wide" href="#shelf-sec">Shop the collection</a>
+        <a class="btn btn--ghost btn--wide" data-wa target="_blank" rel="noopener">WhatsApp us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band rv">
+  <dl class="band__in">
+    <div class="band__c"><dt>Finish</dt><dd>Anti-tarnish gold tone</dd></div>
+    <div class="band__c"><dt>Delivery</dt><dd>All India, 4–7 days</dd></div>
+    <div class="band__c"><dt>Payment</dt><dd>Prepaid only, no COD</dd></div>
+    <div class="band__c"><dt>Photos</dt><dd>Shot on a real hand</dd></div>
+  </dl>
+</div>
+
+<!-- ══ SHOP — everything below comes from data/products.csv ══ -->
+<section class="sec" id="shelf-sec">
+  <div class="wrap">
+    <div class="sec__head sec__head--mid rv">
+      <span class="label">The collection</span>
+      <h2>Pieces that keep their colour.</h2>
+      <p>Most fashion jewellery fades within a month. Everything here is anti-tarnish plated, so it stays gold through daily wear.</p>
+    </div>
+    <div class="filters rv" id="filters"></div>
+    <div class="shelf rv" id="shelf"></div>
+  </div>
+</section>
+
+<section class="sec sec--paper" id="care">
+  <div class="wrap">
+    <div class="sec__head sec__head--mid rv">
+      <span class="label">Care</span>
+      <h2>Four habits that double its life.</h2>
+      <p>Anti-tarnish plating is durable, not indestructible. These four things are the whole of it.</p>
+    </div>
+    <div class="steps rv">
+      <div class="step"><span class="step__no">01</span><h3>Last on, first off</h3>
+        <p>Put jewellery on after perfume, lotion and hairspray, and take it off before anything else. Alcohol and oils are what strip plating, not wear.</p></div>
+      <div class="step"><span class="step__no">02</span><h3>Keep it dry</h3>
+        <p>Take it off before a shower, the pool or the gym. Chlorine and sweat both dull the finish faster than anything else on this list.</p></div>
+      <div class="step"><span class="step__no">03</span><h3>Wipe after wearing</h3>
+        <p>A dry soft cloth, ten seconds. This one habit matters more than any polish or cleaning solution.</p></div>
+      <div class="step"><span class="step__no">04</span><h3>Store it apart</h3>
+        <p>In the pouch it came in, not loose in a box. Pieces rubbing against each other is the most common cause of scratched plating.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ship">
+  <div class="wrap">
+    <div class="sec__head sec__head--mid rv">
+      <span class="label">Ordering</span>
+      <h2>How it works.</h2>
+      <p>Place your order here, we confirm on WhatsApp, you pay, we post. No account needed.</p>
+    </div>
+    <div class="ship rv">
+      <div class="ship__cell"><b>Prepaid</b><span>No COD</span>
+        <p>We send a UPI link or QR after confirming. Nothing is charged on this website.</p></div>
+      <div class="ship__cell"><b>All India</b><span>Tracked courier</span><p data-s="ship_india"></p></div>
+      <div class="ship__cell"><b>Dispatch</b><span>Monday to Saturday</span><p data-s="ship_note"></p></div>
+      <div class="ship__cell"><b>Returns</b><span>Please read first</span><p data-s="policy_returns"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--paper" id="faq">
+  <div class="wrap">
+    <div class="sec__head sec__head--mid rv"><span class="label">Questions</span><h2>The ones we're asked most.</h2></div>
+    <div class="faq rv">
+      <details><summary>What does anti-tarnish actually mean?</summary>
+        <p>The base metal is sealed with a protective coating before plating, so air and moisture reach it far more slowly. It means the piece keeps its colour through months of normal wear instead of weeks. It doesn't mean it will survive swimming, sweat or perfume — see the care section.</p></details>
+      <details><summary>Is this real gold?</summary>
+        <p>No, and we'd rather say so plainly. It's gold-tone plated fashion jewellery. That's why a chain is ₹499 and not ₹49,000. It looks the part and it lasts, but it isn't an investment piece.</p></details>
+      <details><summary>Why no cash on delivery?</summary>
+        <p>Because refused COD parcels cost us both the delivery and the return courier, and on pieces at this price that wipes out several orders' worth of margin. Prepaid keeps prices where they are. We send a UPI link the moment your order is confirmed.</p></details>
+      <details><summary>How do I know my ring size?</summary>
+        <p>Take a ring you already wear on that finger, measure the inside edge to edge in millimetres, and message us the number. Sizes 6 to 9 cover most people. Message before ordering rather than after — rings can't be exchanged.</p></details>
+      <details><summary>What if it arrives damaged?</summary>
+        <p>Record a video while you open the parcel, without cutting it. If a piece is broken or is not what you ordered, send us that video and we'll replace it. Without the opening video we can't tell a courier problem from a wear problem, which is why we ask.</p></details>
+      <details><summary>Can I return something I just didn't like?</summary>
+        <p>No — every listing says no refund and no exchange, and we hold to it. It's why we photograph every piece on a real hand rather than using supplier images, so you can judge the size before you buy. Ask us anything before ordering and we'll answer honestly, including telling you when something won't suit what you described.</p></details>
+      <details><summary>Do you do bulk or wedding orders?</summary>
+        <p>Yes — bridesmaid sets, return gifts and hampers. Message us with the quantity and budget and we'll put options together. Allow two weeks.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <div class="foot__brand" data-s="brand_name"></div>
+        <div class="foot__by" data-s="brand_by"></div>
+        <p style="color:var(--ink-soft);font-size:.92rem;max-width:34ch" data-s="intro"></p>
+      </div>
+      <div><h4>Shop</h4><ul>
+        <li><a href="#shelf-sec">The collection</a></li>
+        <li><a href="track.html">Track an order</a></li>
+        <li><a href="#ship">Shipping</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul></div>
+      <div><h4>Find us</h4><ul>
+        <li><a data-ig target="_blank" rel="noopener"></a></li>
+        <li><a data-wa target="_blank" rel="noopener"></a></li>
+        <li><span style="color:var(--ink-soft)" data-s="location"></span></li>
+      </ul></div>
+    </div>
+    <div class="foot__fine">
+      <span>© <span id="yr"></span> <span data-s="brand_name"></span></span>
+      <span data-s="footer_note"></span>
+      <span>Made in India</span>
+    </div>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag">
+  <div class="drawer__top">
+    <h2 id="drawerTitle">Your bag</h2>
+    <button class="x" id="closeCart" aria-label="Close">×</button>
+  </div>
+  <div class="drawer__body" id="cartBody"></div>
+  <div class="drawer__foot" id="cartFoot"></div>
+</aside>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
